@@ -128,3 +128,4 @@ We get, CF = (1.59*103*10-7) / 15.9*103
 
 **RESULT:**
 Thus the Integrator and Differentiator are designed and simulated performance was successfully tested using op-amp IC 741 and LT SPICE.
+<img width="1080" height="698" alt="WhatsApp Image 2026-12-29 at 14 22 55" src="https://github.com/user-attachments/assets/2cac091d-646c-420e-b709-a5395246d1c4" />
