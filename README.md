@@ -63,38 +63,40 @@ We get, CF = (1.59*103*10-7) / 15.9*103
  
 **INTEGRATOR:**
   **CIRCUIT DIAGRAM**
-<img width="1600" height="715" alt="WhatsApp Image 2026-12-15 at 23 20 23" src="https://github.com/user-attachments/assets/815f97c1-ef5f-4b50-87c9-2dd34843013f" />
+<img width="1080" height="612" alt="WhatsApp Image 2026-12-29 at 14 18 38" src="https://github.com/user-attachments/assets/840e300f-3e31-4e91-a7e9-a1d4ee733ae0" />
+
 
 
   **MODEL GRAPH:**
-<img width="899" height="1599" alt="WhatsApp Image 2026-12-15 at 23 24 08" src="https://github.com/user-attachments/assets/a3f9e380-cbf6-4246-8628-4384d10a7c80" />
+
+<img width="828" height="1073" alt="WhatsApp Image 2026-12-29 at 14 19 36" src="https://github.com/user-attachments/assets/9a54c1ee-90a4-4fa1-8e38-281dafc42b90" />
 
 
   **TABULATION:**
- <img width="581" height="252" alt="image" src="https://github.com/user-attachments/assets/9ae32963-de9a-43e4-a3e8-24113070295d" />
+<img width="1080" height="460" alt="WhatsApp Image 2026-12-29 at 14 19 01" src="https://github.com/user-attachments/assets/5e1aa923-e60e-431c-9152-a2041024b7f2" />
+
 
 
 **GRAPH:**
-
-<img width="1200" height="1600" alt="WhatsApp Image 2026-12-15 at 23 20 25" src="https://github.com/user-attachments/assets/1d5b01e8-dea8-4af5-9451-b8b422b82739" />
+<img width="908" height="1280" alt="WhatsApp Image 2026-12-29 at 14 20 57" src="https://github.com/user-attachments/assets/94658226-b6a0-4b35-ad56-95ca4ea685a1" />
 
 
 **DIFFERENTIATOR:**
   **CIRCUIT DIAGRAM**
+<img width="1280" height="952" alt="WhatsApp Image 2026-12-29 at 14 19 50" src="https://github.com/user-attachments/assets/15def784-c85e-4b3b-b63d-a9fb715e4ecf" />
 
-<img width="621" height="406" alt="image" src="https://github.com/user-attachments/assets/56e5fecf-b0d6-4860-9552-214c705565c7" />
 
   **MODEL GRAPH:**
-<img width="516" height="621" alt="image" src="https://github.com/user-attachments/assets/c360400b-329b-416f-9dcb-36f7897b026f" />
+<img width="912" height="1135" alt="WhatsApp Image 2026-12-29 at 14 22 39" src="https://github.com/user-attachments/assets/d0eee0c1-1258-4233-b4ef-4ae55abb7b9b" />
 
 
   **TABULATION:**
+<img width="1280" height="610" alt="WhatsApp Image 2026-12-29 at 14 22 25" src="https://github.com/user-attachments/assets/8c1976d3-9a17-4968-8f63-bbda36b3489b" />
 
- <img width="1600" height="1200" alt="WhatsApp Image 2026-12-15 at 23 20 26" src="https://github.com/user-attachments/assets/3bd356db-ad42-4b03-a488-b6371db1067e" />
 
 **GRAPH:**
 
-<img width="1200" height="1600" alt="WhatsApp Image 2026-12-15 at 23 20 25" src="https://github.com/user-attachments/assets/b2257ff0-7f68-4edf-bf3c-88dec2a0a533" />
+<img width="888" height="1280" alt="WhatsApp Image 2026-12-29 at 14 21 23" src="https://github.com/user-attachments/assets/d0d47225-964a-4283-b8f2-d443e0ed9aae" />
 
 
 
